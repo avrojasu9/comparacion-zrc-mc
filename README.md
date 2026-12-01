@@ -11,4 +11,3 @@ Visor cartográfico en HTML, CSS, JavaScript y Leaflet. Compara cuatro escenario
 - Capas territoriales y de contexto: límites municipales y veredales, reserva forestal, solicitudes indígenas, resguardos formalizados.
 - Datos GeoJSON estáticos, sin dependencias de la cuenta ArcGIS Online original para las capas vectoriales.
 
-aflet ni filtros.
